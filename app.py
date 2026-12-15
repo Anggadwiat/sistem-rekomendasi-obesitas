@@ -8,7 +8,7 @@ from sklearn.metrics.pairwise import cosine_similarity
 # KONFIGURASI HALAMAN
 # ==========================================
 st.set_page_config(
-    page_title="NutriMatch ID | Sistem Rekomendasi Menu Obesitas",
+    page_title="Sistem Rekomendasi Menu Obesitas",
     page_icon="🥗",
     layout="wide",
     initial_sidebar_state="expanded"
