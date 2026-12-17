@@ -551,7 +551,7 @@ def jalankan_cbf(df_menu, target_sesi, top_n=5, exclude_names=None):
 st.markdown("""
 <div class="hero-banner">
     <div class="hero-badge-row">
-        <span class="hero-badge">🥗 Smart Clinical Nutrition</span>
+        <span class="hero-badge">🥗 Rekomendasi Menu Makanan</span>
         <span class="hero-badge">📐 Mifflin-St Jeor & IMT Kemenkes RI</span>
         <span class="hero-badge">🤖 Content-Based Filtering (Cosine Similarity)</span>
     </div>
